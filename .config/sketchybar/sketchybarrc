@@ -24,7 +24,7 @@ SPACE_ICONS=("1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
 for i in "${!SPACE_ICONS[@]}"
 do
   sid=$(($i+1))
-  sketchybar --add space space.$sid left                               \
+  sketchybar --add space space.$sid center                               \
              --set space.$sid associated_space=$sid                      \
                               icon=${SPACE_ICONS[i]}                     \
                               background.color=0x22ffffff                \
@@ -39,13 +39,7 @@ do
                               script="$PLUGIN_DIR/space.sh"              \
                --subscribe space.$sid mouse.clicked
 done
-
-sketchybar --add item space_separator center                       \
-           --set space_separator icon=                            \
-                                 padding_left=10                   \
-                                 padding_right=10                  \
-                                 label.drawing=off                 \
-                                 click_script='yabai -m space --create && sketchybar --trigger space_change'                               
+                             
 
 sketchybar --add bracket spaces '/space\..*/'               \
            --set         spaces background.color=0x20000000 \

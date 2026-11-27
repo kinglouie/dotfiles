@@ -15,10 +15,8 @@ yabai -m config                                 \
     window_origin_display        default        \
     window_placement             second_child   \
     window_zoom_persist          on             \
-    window_topmost               off            \
     window_shadow                on             \
     window_animation_duration    0.2            \
-    window_animation_frame_rate  120            \
     window_opacity_duration      0.1            \
     active_window_opacity        1.0            \
     normal_window_opacity        0.60           \
@@ -26,19 +24,16 @@ yabai -m config                                 \
     split_ratio                  0.50           \
     split_type                   auto           \
     auto_balance                 off            \
-    top_padding                  27             \
-    bottom_padding               10             \
-    left_padding                 10             \
-    right_padding                10             \
+    top_padding                  50             \
+    bottom_padding               30             \
+    left_padding                 30             \
+    right_padding                30             \
     window_gap                   30             \
     layout                       bsp            \
     mouse_modifier               fn             \
     mouse_action1                move           \
     mouse_action2                resize         \
     mouse_drop_action            swap
-
-# window layer fix for teams screen sharing
-yabai -m window --layer normal
 
 yabai -m config auto_balance on
 

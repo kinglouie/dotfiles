@@ -1,0 +1,11 @@
+rupa/z
+changyuheng/fz
+# set up Zsh completions with plugins
+mattmc3/ez-compinit
+
+mattmc3/zephyr path:plugins/history
+sindresorhus/pure kind:fpath
+zsh-users/zsh-completions kind:fpath path:src
+zsh-users/zsh-autosuggestions
+changyuheng/zsh-interactive-cd
+zdharma-continuum/fast-syntax-highlighting kind:defer
