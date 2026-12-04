@@ -10,6 +10,7 @@ alias ..="cd .."
 alias ...="cd ../.."
 alias ....="cd ../../.."
 alias .....="cd ../../../.."
+alias vim="nvim"
 
 # nvm (Homebrew)
 export NVM_DIR="$HOME/.nvm"
