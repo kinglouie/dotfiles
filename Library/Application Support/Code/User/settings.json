@@ -1,0 +1,15 @@
+{
+    "workbench.startupEditor": "none",
+    "claudeCode.hideOnboarding": true,
+    "chat.disableAIFeatures": true,
+    "git.autofetch": true,
+    "editor.fontFamily": "FiraCode Nerd Font Mono",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "terminal.integrated.mouseWheelScrollSensitivity": 3,
+    "terminal.integrated.gpuAcceleration": "off",
+    "workbench.browser.openLocalhostLinks": false,
+    "claudeCode.preferredLocation": "sidebar",
+    "svelte.enable-ts-plugin": true,
+    "workbench.colorTheme": "Dracula Theme",
+    "editor.fontLigatures": true
+}
