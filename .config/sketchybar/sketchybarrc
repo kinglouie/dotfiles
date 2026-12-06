@@ -56,6 +56,13 @@ sketchybar --add item clock center                             \
 
 
 
+# Unsichtbares Item: setzt die Positionen von Spaces und Uhr je nach Bildschirm (Ultrawide: Mitte, sonst
+# Spaces links und Uhr rechts), siehe plugins/layout.sh.
+sketchybar --add item layout left                              \
+           --set layout drawing=off                            \
+                        script="$PLUGIN_DIR/layout.sh"         \
+           --subscribe layout display_change
+
 ##### Finalizing Setup #####
 # The below command is only needed at the end of the initial configuration to
 # force all scripts to run the first time, it should never be run in an item script.
